@@ -171,7 +171,6 @@ export default function Home() {
         {/* ===== FAQ SECTION (replaces numbered process strip) ===== */}
         <section className="bg-steel-mid py-16 md:py-20 border-y border-steel-light">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <p className="iron-label mb-3">Common Questions</p>
             <h2 className="iron-display text-2xl sm:text-3xl mb-10">
               WHAT DRIVERS ASK US
             </h2>
@@ -200,7 +199,6 @@ export default function Home() {
         {/* ===== TESTIMONIALS ===== */}
         <section className="bg-steel-deep py-20 md:py-24">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <p className="iron-label mb-3">What Drivers Say</p>
             <h2 className="iron-display text-3xl sm:text-4xl mb-12">
               REAL CALLS. REAL ARRIVALS.
             </h2>
